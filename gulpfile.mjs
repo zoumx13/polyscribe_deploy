@@ -120,30 +120,30 @@ gulp.task('images', function() {
     .pipe(bs.stream());
 });
 
-// Générer sitemap.xml dynamiquement avec la date du jour
+// Générer sitemap.xml avec la vraie date de modification de chaque page (maj)
 gulp.task('seo', function(done) {
   const fs2 = fs;
   const today = new Date().toISOString().split('T')[0];
   
+  // maj : à changer seulement quand le contenu de la page change vraiment
   const pages = [
-    {url:'',         freq:'weekly',  prio:'1.0'},
-    {url:'etudiants.html',                          freq:'monthly', prio:'0.9'},
-    {url:'plans-architecte-marseille.html',          freq:'monthly', prio:'0.85'},
-    {url:'externalisation-impression-marseille.html',freq:'monthly', prio:'0.85'},
-    {url:'reprographie-marseille.html',              freq:'monthly', prio:'0.8'},
-    {url:'impression-affiche-marseille.html',        freq:'monthly', prio:'0.75'},
-    {url:'impression-flyer-marseille.html',          freq:'monthly', prio:'0.75'},
-    {url:'location-salle-marseille.html',            freq:'monthly', prio:'0.7'},
-    {url:'architectes.html',                         freq:'monthly', prio:'0.7'},
-    {url:'avocats.html',                             freq:'monthly', prio:'0.65'},
-    {url:'associations.html',                        freq:'monthly', prio:'0.65'},
-    {url:'autoentrepreneurs.html',                   freq:'monthly', prio:'0.65'},
+    {url:'',         freq:'weekly',  prio:'1.0', maj:'2026-12-27'},
+    {url:'etudiants.html',                          freq:'monthly', prio:'0.9', maj:'2026-12-27'},
+    {url:'plans-architecte-marseille.html',          freq:'monthly', prio:'0.85', maj:'2026-12-27'},
+    {url:'externalisation-impression-marseille.html',freq:'monthly', prio:'0.85', maj:'2026-10-04'},
+    {url:'reprographie-marseille.html',              freq:'monthly', prio:'0.8', maj:'2026-10-04'},
+    {url:'impression-affiche-marseille.html',        freq:'monthly', prio:'0.75', maj:'2026-12-27'},
+    {url:'impression-flyer-marseille.html',          freq:'monthly', prio:'0.75', maj:'2026-12-27'},
+    {url:'location-salle-marseille.html',            freq:'monthly', prio:'0.7', maj:'2026-10-04'},
+    {url:'avocats.html',                             freq:'monthly', prio:'0.65', maj:'2026-12-27'},
+    {url:'associations.html',                        freq:'monthly', prio:'0.65', maj:'2026-10-04'},
+    {url:'autoentrepreneurs.html',                   freq:'monthly', prio:'0.65', maj:'2026-10-04'},
   ];
 
   const BASE = 'https://www.polyscribe.fr/';
   const urls = pages.map(p => `  <url>
     <loc>${BASE}${p.url}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${p.maj}</lastmod>
     <changefreq>${p.freq}</changefreq>
     <priority>${p.prio}</priority>
   </url>`).join('\n');
@@ -208,6 +208,8 @@ gulp.task('redirects', function(done) {
     '/robots.txt   /robots.txt   200',
     '/llms.txt     /llms.txt     200',
     '/impression-memoire-marseille.html  /etudiants.html  301!',
+    '/architectes.html  /plans-architecte-marseille.html  301!',
+    '/architectes       /plans-architecte-marseille.html  301!',
     // Toujours en DERNIER : les URL inconnues renvoient 404.html avec un vrai code 404
     // (les fichiers existants sont servis normalement, la règle ne les touche pas)
     '/*  /404.html  404'

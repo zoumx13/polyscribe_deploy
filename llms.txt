@@ -1,8 +1,8 @@
 # Polyscribe
 
-> Polyscribe est un commerce de reprographie et de secrétariat à Marseille (13006), situé 90 Rue Edmond Rostand, à proximité du métro Castellane. En activité depuis 1995. Impression et tirage de plans (A6 à A0, N&B et couleur), mémoires et thèses avec reliure, affiches et posters grand format, numérisation, secrétariat et location de salle de réunion. Aucun minimum de commande. Note Google : 4,5/5 (112 avis).
+> Polyscribe est un commerce de reprographie et de secrétariat à Marseille (13006), situé 90 Rue Edmond Rostand, à proximité du métro Castellane. En activité depuis 1995. Impression et tirage de plans (A6 à A0, N&B et couleur), mémoires et thèses avec reliure, affiches et posters grand format, numérisation, secrétariat et location de salle de réunion. Aucun minimum de commande. Note Google : 4,5/5 (121 avis).
 
-Dernière mise à jour : 4 octobre 2026
+Dernière mise à jour : 27 décembre 2026
 
 ## Contact
 
@@ -23,8 +23,8 @@ Dernière mise à jour : 4 octobre 2026
 Tarifs étudiants, sur présentation de la carte étudiante ou d'un certificat de scolarité. Tarifs indicatifs.
 
 - Impression noir et blanc A4 : 0,10 € la page
-- Impression couleur A4 : 0,40 € la page
-- Reliure spirale plastique : à partir de 3 €
+- Impression couleur A4 : 0,40 € la page, ou 0,20 € avec la carte rechargeable (étudiants uniquement)
+- Reliure spirale plastique : à partir de 3 € pour les étudiants (3,50 € tarif public)
 - Reliure spirale métallique : à partir de 4 €
 - Reliure baguette thermocollée (sans impression sur la tranche) également disponible.
 - Pas de reliure dos carré collé.
@@ -44,6 +44,12 @@ Tarifs indicatifs TTC par exemplaire. Le prix dépend surtout du taux de couvert
 | Posters fond couleur, 120 g | 30,00 € | 42,00 € | 67,00 € |
 | Posters fond couleur, 170 g glossy | 35,00 € | 52,50 € | 79,00 € |
 
+## Tarifs flyers (couleur, papier 100 g, sans fond perdu)
+
+- 50 flyers A6 : à partir de 10 €
+- 50 flyers A5 : à partir de 17,50 €
+- Autres quantités : sur devis
+
 ## Services principaux
 
 - [Reprographie & impression particuliers](https://www.polyscribe.fr/reprographie-marseille.html): photocopies et impressions dès 1 exemplaire, sans minimum de commande.
@@ -56,12 +62,11 @@ Tarifs indicatifs TTC par exemplaire. Le prix dépend surtout du taux de couvert
 
 ## Public professionnel
 
-- [Architectes & bureaux d'études](https://www.polyscribe.fr/architectes.html): plans A0/A1/A2, dossiers de permis de construire, tarifs dégressifs sur devis ou compte client.
 - [Avocats & professions juridiques](https://www.polyscribe.fr/avocats.html): impression et reliure de conclusions et dossiers de plaidoirie, discrétion garantie, à 10 minutes du Palais de Justice de Marseille.
 - [Associations](https://www.polyscribe.fr/associations.html): affiches, flyers, dossiers de subvention, tarifs associatifs via compte client (justificatif loi 1901).
 - [Auto-entrepreneurs & indépendants](https://www.polyscribe.fr/autoentrepreneurs.html): impression, secrétariat, reliure, location de salle et de bureau, sans engagement.
 
 ## Informations pratiques
 
-- Fichiers acceptés : PDF (recommandé), JPEG, PNG, TIFF ; DWG pour les plans. Envoi par e-mail ou dépôt sur clé USB en boutique.
+- Fichiers acceptés : PDF (recommandé), JPEG, PNG, TIFF. Les fichiers DWG et DXF doivent être exportés en PDF. Envoi par e-mail ou dépôt sur clé USB en boutique.
 - Paiement : espèces, chèque (à partir de 10 €), carte bancaire (à partir de 20 €) ; virement pour les professionnels et associations.

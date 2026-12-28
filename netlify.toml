@@ -35,6 +35,18 @@
   force = true
 
 [[redirects]]
+  from = "/architectes.html"
+  to = "/plans-architecte-marseille.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/architectes"
+  to = "/plans-architecte-marseille.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/llms.txt"
   to = "/llms.txt"
   status = 200
