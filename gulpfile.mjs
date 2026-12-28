@@ -127,8 +127,9 @@ gulp.task('seo', function(done) {
   
   // maj : à changer seulement quand le contenu de la page change vraiment
   const pages = [
-    {url:'',         freq:'weekly',  prio:'1.0', maj:'2026-12-27'},
-    {url:'etudiants.html',                          freq:'monthly', prio:'0.9', maj:'2026-12-27'},
+    {url:'',         freq:'weekly',  prio:'1.0', maj:'2026-12-28'},
+    {url:'tarifs-impression-marseille.html',         freq:'monthly', prio:'0.9', maj:'2026-12-28'},
+    {url:'etudiants.html',                          freq:'monthly', prio:'0.9', maj:'2026-12-28'},
     {url:'plans-architecte-marseille.html',          freq:'monthly', prio:'0.85', maj:'2026-12-27'},
     {url:'externalisation-impression-marseille.html',freq:'monthly', prio:'0.85', maj:'2026-10-04'},
     {url:'reprographie-marseille.html',              freq:'monthly', prio:'0.8', maj:'2026-10-04'},
@@ -157,6 +158,7 @@ ${urls}
   fs2.writeFileSync('./dist/sitemap.xml', xml);
   fs2.copyFileSync('./robots.txt', './dist/robots.txt');
   fs2.copyFileSync('./llms.txt', './dist/llms.txt');
+  fs2.copyFileSync('./tarifs-polyscribe.pdf', './dist/tarifs-polyscribe.pdf');
   console.log('SEO files generated with date: ' + today);
   done();
 });

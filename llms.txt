@@ -2,7 +2,7 @@
 
 > Polyscribe est un commerce de reprographie et de secrétariat à Marseille (13006), situé 90 Rue Edmond Rostand, à proximité du métro Castellane. En activité depuis 1995. Impression et tirage de plans (A6 à A0, N&B et couleur), mémoires et thèses avec reliure, affiches et posters grand format, numérisation, secrétariat et location de salle de réunion. Aucun minimum de commande. Note Google : 4,5/5 (121 avis).
 
-Dernière mise à jour : 27 décembre 2026
+Dernière mise à jour : 28 décembre 2026
 
 ## Contact
 
@@ -23,13 +23,24 @@ Dernière mise à jour : 27 décembre 2026
 Tarifs étudiants, sur présentation de la carte étudiante ou d'un certificat de scolarité. Tarifs indicatifs.
 
 - Impression noir et blanc A4 : 0,10 € la page
-- Impression couleur A4 : 0,40 € la page, ou 0,20 € avec la carte rechargeable (étudiants uniquement)
+- Impression couleur A4 : 0,40 € la page, ou dès 0,20 € avec la carte rechargeable (étudiants uniquement)
 - Reliure spirale plastique : à partir de 3 € pour les étudiants (3,50 € tarif public)
-- Reliure spirale métallique : à partir de 4 €
+- Reliure spirale métallique : à partir de 4 € (le prix des reliures dépend du nombre de pages)
 - Reliure baguette thermocollée (sans impression sur la tranche) également disponible.
 - Pas de reliure dos carré collé.
-- Exemple : un rapport de fin d'études de 50 pages en noir et blanc avec reliure spirale plastique revient à environ 8 € (5 € d'impression + 3 € de reliure).
+- Exemple : un rapport de fin d'études de 50 pages en noir et blanc avec reliure spirale plastique revient au plus à 9 € (5 € d'impression + 4 € de reliure au tarif public, avant remise étudiante).
 - Délai : le jour même dans la plupart des cas ; ouvert le samedi matin pour les soutenances du début de semaine.
+
+## Tarifs publics 2027 (A4, TTC)
+
+Tous les prix : https://www.polyscribe.fr/tarifs-impression-marseille.html
+
+- Photocopie N&B : 0,50 € l'unité ; 0,20 € la page de 5 à 50 copies ; 1 000 copies 80 €
+- Photocopie couleur : 1 € l'unité ; 0,60 € la page de 5 à 25 copies ; 1 000 copies 200 €
+- Reliure spirale plastique : 3,50 € (1 à 10 pages) à 6 € (201 à 450 pages)
+- Plastification : A5 1,50 €, A4 2 €, A3 2,50 €
+- Numérisation : forfait 2 €, plus 0,20 € la page jusqu'à 25 pages, 0,10 € au-delà
+- Dactylographie : dès 3 € la page ; CV : dès 10 €
 
 ## Tarifs grand format (traceur, jusqu'à l'A0)
 
