@@ -133,7 +133,7 @@ gulp.task('seo', function(done) {
     {url:'plans-architecte-marseille.html',          freq:'monthly', prio:'0.85', maj:'2026-12-27'},
     {url:'externalisation-impression-marseille.html',freq:'monthly', prio:'0.85', maj:'2026-10-04'},
     {url:'reprographie-marseille.html',              freq:'monthly', prio:'0.8', maj:'2026-10-04'},
-    {url:'impression-affiche-marseille.html',        freq:'monthly', prio:'0.75', maj:'2026-12-27'},
+    {url:'impression-affiche-marseille.html',        freq:'monthly', prio:'0.75', maj:'2026-12-28'},
     {url:'impression-flyer-marseille.html',          freq:'monthly', prio:'0.75', maj:'2026-12-27'},
     {url:'location-salle-marseille.html',            freq:'monthly', prio:'0.7', maj:'2026-10-04'},
     {url:'avocats.html',                             freq:'monthly', prio:'0.65', maj:'2026-12-27'},
