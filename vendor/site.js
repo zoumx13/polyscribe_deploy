@@ -7,14 +7,13 @@
 
   // Périodes spéciales (remplacent l'horaire habituel pendant ces dates, incluses) :
   const EXCEPTIONS=[
-    {start:'2026-06-29',end:'2026-07-12',hours:{1:[[540,750],[780,1020]],2:[[540,750],[780,1020]],3:[[540,750],[780,1020]],4:[[540,750],[780,1020]],5:[[540,750],[780,1020]]},label:'29 juin → 12 juillet',display:'Lun-Ven 9h–12h30 / 13h–17h'},
-    {start:'2026-07-13',end:'2026-07-31',hours:{1:[[540,720]],2:[[540,720]],3:[[540,720]],4:[[540,720]],5:[[540,720]]},label:'13 → 31 juillet',display:'Lun-Ven 9h–12h'},
-    {start:'2026-08-01',end:'2026-08-19',hours:{},label:'1er → 19 août',display:'Fermeture'},
-    {start:'2026-08-20',end:'2026-08-31',hours:{1:[[540,750],[780,900]],2:[[540,750],[780,900]],3:[[540,750],[780,900]],4:[[540,750],[780,900]],5:[[540,750],[780,900]]},label:'20 → 31 août',display:'Lun-Ven 9h–12h30 / 13h–15h'}
+    {start:'2026-12-26',end:'2026-12-27',hours:{},label:'26 → 27 décembre',display:'Fermé'},
+    {start:'2026-12-28',end:'2026-12-30',hours:{1:[[540,780]],2:[[540,780]],3:[[540,780]]},label:'28 → 30 décembre',display:'9h–13h'},
+    {start:'2026-12-31',end:'2027-01-03',hours:{},label:'31 décembre → 3 janvier',display:'Fermé'}
   ];
   // Dernier jour où une exception s'applique : le popup ne s'affiche plus après cette date.
-  const POPUP_LAST_DAY = EXCEPTIONS[EXCEPTIONS.length-1].end; // '2026-08-31'
-  const RESUME_LABEL = '1er septembre'; // reprise des horaires habituels
+  const POPUP_LAST_DAY = EXCEPTIONS[EXCEPTIONS.length-1].end; 
+  const RESUME_LABEL = 'lundi 4 janvier'; // reprise des horaires habituels
 
   const DAYS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
   const mins=d=>d.getHours()*60+d.getMinutes();
@@ -59,7 +58,7 @@
   if(!modal) return;
   const body=document.getElementById('summerModalBody');
   if(body){
-    let html="<p style=\"margin-top:1rem;\">Polyscribe adapte ses horaires pour l'été :</p>";
+    let html="<p style=\"margin-top:1rem;\">Polyscribe adapte ses horaires pour les fêtes :</p>";
     for(const ex of EXCEPTIONS){
       html+=`<div class="hours-row"><span>${ex.label}</span><span>${ex.display}</span></div>`;
     }
@@ -67,10 +66,10 @@
     body.innerHTML=html;
   }
 
-  if(localStorage.getItem('ps-summer2026-dismissed')==='1') return;
+  if(localStorage.getItem('ps-fetes2026-dismissed')==='1') return;
   setTimeout(()=>modal.classList.add('open'),600);
   const closeBtn=document.getElementById('summerModalClose');
-  const dismiss=()=>{modal.classList.remove('open');localStorage.setItem('ps-summer2026-dismissed','1');};
+  const dismiss=()=>{modal.classList.remove('open');localStorage.setItem('ps-fetes2026-dismissed','1');};
   if(closeBtn) closeBtn.addEventListener('click',dismiss);
   modal.addEventListener('click',e=>{if(e.target===modal)dismiss();});
 
